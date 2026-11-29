@@ -33,7 +33,7 @@
 
 <a href="https://t.me/tianyanSGKbot?start=88" target="_blank"><img src="https://i.urusai.cc/tDZF7.jpeg" alt="天眼社工库查询工具-社工库开盒-免费社工库下载" border="0" style="width:380px;"></a>
 
-* 社工库账号：<a href="https://t.me/tianyanSGKbot?start=88" target="_blank">@tianyanSGKbot</a>
+* 社工库账号：<a href="https://t.me/tianyanSGKbot?start=88" target="_blank">免费天眼社工库</a>
 * 教程见: <a href="#使用教程" target="_blank" >视频教程</a>。
 
 ## 天机阁社工库⭐⭐⭐⭐⭐
