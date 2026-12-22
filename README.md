@@ -12,7 +12,7 @@
 
 使用如下图：
 
-<a href="https://www.mfsgk.com/18.html" target="_blank"><img src="pic/ajl.png" alt="暗精灵社工库" border="0" style="width:380px;"></a>
+<a href="https://www.mfsgk.net/18.html" target="_blank"><img src="pic/ajl.png" alt="暗精灵社工库" border="0" style="width:380px;"></a>
 
 ## 情报局社工库-玄武⭐⭐⭐⭐⭐
 
@@ -45,7 +45,7 @@
 <a href="https://t.me/tianjigeSGKbot?start=88" target="_blank"><img src="https://i.urusai.cc/7qvqC.jpeg" alt="天机阁社工库查询工具-社工库开盒-免费社工库下载" border="0" style="width:380px;"></a>
 
 * 社工库账号：<a href="https://t.me/tianjigeSGKbot?start=88" target="_blank">天机阁社工库官方账号</a>
-* 详见: <a href="https://www.mfsgk.com/273.html" target="_blank" >天机阁社工库使用教程</a>。
+* 详见: <a href="https://www.mfsgk.net/273.html" target="_blank" >天机阁社工库使用教程</a>。
 
 
 ## 查档王免费社工库⭐⭐⭐⭐⭐
@@ -55,7 +55,7 @@
 <a href="https://t.me/cdw_011bot?start=88" target="_blank"><img src="pic/chadangwang.png" alt="查档王免费社工库" border="0" style="width:380px;"></a>
 
 * 查档王社工库账号：<a href="https://t.me/cdw_011bot?start=88" target="_blank">查档王免费社工库</a>
-* 使用方法: <a href="https://www.mfsgk.com/257.html" target="_blank" >查档王免费社工库如何使用?</a>。
+* 使用方法: <a href="https://www.mfsgk.net/257.html" target="_blank" >查档王免费社工库如何使用?</a>。
 
 ## 六扇门查档社工库⭐⭐⭐⭐⭐
 
@@ -71,7 +71,7 @@
 AISGK社工库是一个全网最强免费社工库，原知名AI社工库，功能非常齐全和超高的准确率，简单易上手现分享给大家。
 
 * 账号：<a href="https://t.me/aisgk111111bot?start=90" target="_blank">AI社工库</a>
-* 开始使用：<a href="https://www.mfsgk.com/22.html" target="_blank">AISGK社工库如何使用</a>。
+* 开始使用：<a href="https://www.mfsgk.net/22.html" target="_blank">AISGK社工库如何使用</a>。
 
 <a href="https://www.shegongku.top/43.html" target="_blank"><img src="https://i.urusai.cc/azFgI.png" alt="奥创社工库如何使用" border="0" style="width:380px;"></a>
 
@@ -79,7 +79,7 @@ AISGK社工库是一个全网最强免费社工库，原知名AI社工库，功�
 
 免费永旺社工库是一个强势新出的社工库机器人和社工库查询工具，此社工库可查询到: 身份户籍、开房记录、企业信息、事业单位、贷款记录、车牌车主、电话机主、学籍信息、收货信息、常用密码、外卖订单等。开盒必备社工库，这个社工库貌似跟前面的那个智网是同一个。智网社工库换账号地址了。
 
-* 账号：<a href="https://www.mfsgk.com/162.html" target="_blank">免费永旺社工机器人</a>。
+* 账号：<a href="https://www.mfsgk.net/162.html" target="_blank">免费永旺社工机器人</a>。
 * 教程见: <a href="#使用教程" target="_blank" >视频教程</a>。
 
 
@@ -95,16 +95,16 @@ AISGK社工库是一个全网最强免费社工库，原知名AI社工库，功�
 
 免费智网社工库是已泄露用户数据查询工具，每日有三次免费查询次数，智网综合社工库可以查询车牌（全国车主），也可以查询姓名，手机号，性别，年龄，身份证号、微博号、QQ号、快递地址、收件姓名。这个社工库跟后面的永旺社工库账号合并了，直接看下面的吧。
 
-<a href="https://www.mfsgk.com/249.html" target="_blank"><img src="pic/zhiwang.png" alt="智网综合社工库机器人" border="0" style="width:380px;"></a>
+<a href="https://www.mfsgk.net/249.html" target="_blank"><img src="pic/zhiwang.png" alt="智网综合社工库机器人" border="0" style="width:380px;"></a>
 
 * 账号信息：<a href="https://t.me/tianjigeSGKbot?start=88" target="_blank">智网综合社工库机器人</a>；
-* 教程见: <a href="https://www.mfsgk.com/249.html" target="_blank" >视频教程</a>。
+* 教程见: <a href="https://www.mfsgk.net/249.html" target="_blank" >视频教程</a>。
 
 ## 喜力社工库⭐⭐⭐⭐
 
 喜力社工库是一个最新免费手机号社工库,免费自助查询社工库,自然语言猎魔社工库，查询三网机主轨迹，微信号查询社工库，可以免费使用的社工库，很强大的社工库。
 
-* 账号：<a href="https://www.mfsgk.com/230.html" target="_blank">@gnoranceX2025bot</a>。
+* 账号：<a href="https://www.mfsgk.net/230.html" target="_blank">@gnoranceX2025bot</a>。
 * 教程见: <a href="#使用教程" target="_blank" >视频教程</a>。
 
 ## 星盾社工机器人⭐⭐⭐⭐
@@ -118,7 +118,7 @@ AISGK社工库是一个全网最强免费社工库，原知名AI社工库，功�
 
 小红书社工库可以免费查询支付宝绑定信息和疫情行程卡等数据，今天发现又复活了，且数据跟之前相比有所更新，支持查询海量地址信息/电信营业厅信息/QQ号绑定信息/手机号实名信息等。
 
-* 最新社工库软件下载及使用：<a href="https://www.mfsgk.com/139.html" target="_blank">小红书社工库机器人 – 小红书开户机器人</a>；
+* 最新社工库软件下载及使用：<a href="https://www.mfsgk.net/139.html" target="_blank">小红书社工库机器人 – 小红书开户机器人</a>；
 
 
 ## 小熊免费社工库⭐⭐⭐⭐
@@ -140,7 +140,7 @@ AISGK社工库是一个全网最强免费社工库，原知名AI社工库，功�
 
 暗影社工库机器人是个微信社工库查询工具，也支持12306绑定信息查询(带身份证)，号称全网qq绑定数据最大的数据库，独家人脸识别社工库，支持人脸识别、微信开盒、手机号开盒、身份证开盒等功能，最近新上一批数据。
 
-* 账号：<a href="https://www.mfsgk.com/246.html" target="_blank">@暗影社工库</a>
+* 账号：<a href="https://www.mfsgk.net/246.html" target="_blank">@暗影社工库</a>
 * 教程见: <a href="#使用教程" target="_blank" >视频教程</a>。
 
 ## 无名社工库机器人⭐⭐⭐⭐
@@ -162,7 +162,7 @@ X-RAY社工库是一个免费qq社工库,免费微信社工库,可以通过每�
 萬达社工库是一个纯粹的免费社工库机器人,此在线社工库查询工具可以实现全国模糊找人.也是一个免费微信社工库，户籍地址查询社工库，英雄联盟开盒社工库，机器人免费使用，不过需要积分，可以通过签到/分享获得。
 
 * 账号：<a href="https://t.me/mfsgk2026/26" target="_blank">萬达社工库</a>
-* 详情: <a href="https://www.mfsgk.com/323.html" target="_blank" >最新免费微信社工库</a>。
+* 详情: <a href="https://www.mfsgk.net/323.html" target="_blank" >最新免费微信社工库</a>。
 
 ## Hope社工库机器人⭐⭐⭐⭐
 
@@ -195,7 +195,7 @@ Hope社工库是一个免费社工库网站,可以进行模糊搜索，数据不
 seed社工库最新地址更新,该社工库最近更新12亿数据,免费小红书/微信社工库查询系统，支持查询手机机主、身份户籍、快递订单、绑定信息、贷款记录、车主信息、学籍信息、企业法人、保险记录。通过签到、分享可以免费使用，但是测试效果是数据较少，可以换条件多查询几次。
 
 * 社工库账号：<a href="https://t.me/mfsgk2026/24" target="_blank">Seed社工库</a>；
-* 教程：<a href="https://www.mfsgk.com/264.html" target="_blank">社工库2026微信、小红书开户反查</a>。
+* 教程：<a href="https://www.mfsgk.net/264.html" target="_blank">社工库2026微信、小红书开户反查</a>。
 
 ## 一诺免费社工库⭐⭐⭐⭐
 
@@ -210,7 +210,7 @@ seed社工库最新地址更新,该社工库最近更新12亿数据,免费小红
 小孩哥社工库是一个全新免费智能社工库,最近新导入大量数据并更新了账号，简单易用，可以每日签到免费查询~
 
 * 账号信息：<a href="https://t.me/LSMCDLXBOT?start=1" target="_blank">小孩哥社工库机器人</a>；
-* 教程见: <a href="https://www.mfsgk.com/70.html" target="_blank" >小孩哥社工库如何使用</a>。
+* 教程见: <a href="https://www.mfsgk.net/70.html" target="_blank" >小孩哥社工库如何使用</a>。
 
 
 ## 免费社工库|免费|开房|开盒|查人|查档 ⭐⭐⭐
@@ -232,7 +232,7 @@ seed社工库最新地址更新,该社工库最近更新12亿数据,免费小红
 275社工库是一个专业的社工库猎魔工具,功能比较单一，主要是身份三要素查询，知道精确名字和部分身份证，或者模糊名字和部分身份证，
 
 * 账号：<a href="https://t.me/tianyanSGKbot?start=88" target="_blank">275社工库</a>；
-* 教程：<a href="https://www.mfsgk.com/67.html" target="_blank">275社工库开盒使用说明</a>。
+* 教程：<a href="https://www.mfsgk.net/67.html" target="_blank">275社工库开盒使用说明</a>。
 
 
 ## 约翰社工库机器人⭐⭐⭐
@@ -248,14 +248,14 @@ seed社工库最新地址更新,该社工库最近更新12亿数据,免费小红
 新之助社工库是一个免费自动签到的社工库,每日自动为你签到并赠送查询积分.可以免费查询手机运营商数据/微信个人信息/快递收件信息等,支持多条线路选择,直接发送查询条件即可开始查询.
 
 * 账号：<a href="https://t.me/tianyanSGKbot?start=88" target="_blank">新之助社工库</a>；
-* 使用教程： <a href="https://www.mfsgk.com/325.html" target="_blank" >新之助社工库如何使用</a>。
+* 使用教程： <a href="https://www.mfsgk.net/325.html" target="_blank" >新之助社工库如何使用</a>。
 
 ## 智库隐私查询机器人⭐⭐⭐
 
 智库隐私查询机器人是一款免费隐私数据查询社工库,支持微信/QQ/法人/车牌等数据的查询操作,数据来自互联网,同样也是可以免费体验查询.
 
 * 账号：<a href="https://t.me/qingbaobu?start=88" target="_blank">@智库社工库</a>；
-* 详情：<a href="https://www.mfsgk.com/306.html" target="_blank" >智库社工库如何使用</a>。
+* 详情：<a href="https://www.mfsgk.net/306.html" target="_blank" >智库社工库如何使用</a>。
 
 ## 诗人社工库⭐⭐⭐
 
@@ -271,7 +271,7 @@ seed社工库最新地址更新,该社工库最近更新12亿数据,免费小红
 屁屁社工库是非常佛系的一个社工库，贡献者推荐，但有网友说数据量比较少，看这个社工库频道春节还暂停休息一段时间，一个字，绝～，但是可以签到获取积分，白嫖一下，没有查到东西也不吃亏～
 
 * 账号：<a href="https://t.me/tianyanSGKbot?start=88" target="_blank">屁屁侦探社工库机器人</a>；
-* 教程：<a href="https://www.mfsgk.com/1.html" target="_blank" >屁屁社工库如何使用</a>。
+* 教程：<a href="https://www.mfsgk.net/1.html" target="_blank" >屁屁社工库如何使用</a>。
 
 
 ## 鸟哥短信轰炸机器人⭐⭐
@@ -414,7 +414,7 @@ Space社工库拥有最新人员信息数据库,支持身份户籍查询、快�
 
 日月社工库是一个免费个人信息查询社工库,原日月社工库机器人被注销了，目前换了账号了，综合数据社工库，号称永久免费的社工库，查开户，查婚姻，查开房记录，查银行流水，返回数据挺全。功能应该是恢复正常了，看群组里很多人在用。
 
-<a href="https://idouyin.io/41" target="_blank"><img src="pic/new_riyue.png" alt="日月社工库" border="0" style="width:380px;"></a>
+<a href="https://www.mfsgk.net/83.html" target="_blank"><img src="pic/new_riyue.png" alt="日月社工库" border="0" style="width:380px;"></a>
 
 * 账号：<a href="https://www.shegongku.top/485.html" target="_blank">日月开盒社工库</a>；
 * 教程见: <a href="#使用教程" target="_blank" >视频教程</a>。
@@ -422,5 +422,5 @@ Space社工库拥有最新人员信息数据库,支持身份户籍查询、快�
 
 ## 使用教程
 
-* <a href="https://www.mfsgk.com/264.html" target="_blank">2026最新社工库使用视频教程</a>
+* <a href="https://www.mfsgk.net/264.html" target="_blank">2027最新社工库使用视频教程</a>
 * <a href="https://github.com/wwwwho/mfsgk" target="_blank" >最新免费社工库列表</a>
