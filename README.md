@@ -1,6 +1,6 @@
-# 2026最新免费社工库排行(各位看官，麻烦给个star关注一下)
+# 2027最新免费社工库排行(各位看官，麻烦给个star关注一下)
 
-2026最新社工库 telegram 机器人分享,超过60款可以免费使用的社工库,不限于 Telegram 社工库机器人和在线社工库查询网站.定期删除无法使用的社工库，这些免费社工库功能各异，如小红书社工库/微信社工库/手机定位社工库/酒店开房记录查询社工库等，都是基于泄漏隐私数据，看看你是否也处于数据外泄事件之中。
+2027最新社工库 telegram 机器人分享,超过60款可以免费使用的社工库,不限于 Telegram 社工库机器人和在线社工库查询网站.定期删除无法使用的社工库，这些免费社工库功能各异，如小红书社工库/微信社工库/手机定位社工库/酒店开房记录查询社工库等，都是基于泄漏隐私数据，看看你是否也处于数据外泄事件之中。
 
 
 ## 暗精灵社工库⭐⭐⭐⭐⭐
@@ -12,7 +12,7 @@
 
 使用如下图：
 
-<a href="https://www.mfsgk.net/18.html" target="_blank"><img src="pic/ajl.png" alt="暗精灵社工库" border="0" style="width:380px;"></a>
+<a href="https://www.mfsgk.net/telegram-free-shegongku-bot-anjingling-ajl/" target="_blank"><img src="pic/ajl.png" alt="暗精灵社工库" border="0" style="width:380px;"></a>
 
 ## 情报局社工库-玄武⭐⭐⭐⭐⭐
 
@@ -422,5 +422,4 @@ Space社工库拥有最新人员信息数据库,支持身份户籍查询、快�
 
 ## 使用教程
 
-* <a href="https://www.mfsgk.net/264.html" target="_blank">2027最新社工库使用视频教程</a>
-* <a href="https://github.com/wwwwho/mfsgk" target="_blank" >最新免费社工库列表</a>
+* <a href="https://www.mfsgk.net/0-1-start-telegram-shegongku-tutorial/" target="_blank">2027最新社工库使用视频教程</a>
